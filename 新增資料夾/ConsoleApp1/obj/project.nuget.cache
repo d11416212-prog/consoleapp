@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Mq1ERLEp9hw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Administrator\\Desktop\\新增資料夾\\ConsoleApp1\\ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
